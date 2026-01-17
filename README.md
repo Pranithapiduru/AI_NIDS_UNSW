@@ -1,2 +1,12 @@
-# AI_NIDS_UNSW
-The AI-Based Network Intrusion Detection System (NIDS) is designed to identify and analyze malicious activities in network traffic using machine learning techniques. The system uses the UNSW-NB15 dataset to train a Random Forest classifier that accurately classifies network traffic as either normal or attack. 
+# AI-Based Network Intrusion Detection System
+
+Dataset: UNSW-NB15 (Kaggle)  
+Algorithm: Random Forest  
+Framework: Streamlit  
+
+## Run Order
+1. Activate venv  
+2. pip install -r requirements.txt  
+3. python preprocessing/preprocess.py  
+4. python models/train_model.py  
+5. streamlit run app.py
